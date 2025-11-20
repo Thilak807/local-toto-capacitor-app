@@ -1,0 +1,6 @@
+{
+  "appId": "com.localtoto.app",
+  "appName": "ReactWebAppWrapper",
+  "webDir": "../../frontend-public-main/frontend-public-main/dist",
+  "bundledWebRuntime": false
+}
